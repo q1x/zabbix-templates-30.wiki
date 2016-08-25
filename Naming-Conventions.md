@@ -23,7 +23,7 @@ The second field contains a denominator for the template type (see [[Hierarchy|T
 - Profiles: `prof`
 
 
-## Hostgroups
+# Hostgroups
 Hostgroups are used to group templates per template type (see [Hierarchy](#template-hierarchy)) and per category.
 
 As hostgroups lack hierarchy in Zabbix 3.0.x (see [ZBXNEXT-1262](https://support.zabbix.com/browse/ZBXNEXT-1262)), we need to define another way to organise the templates in a hierarchical way.
@@ -33,7 +33,7 @@ This will also make it easier to parse the group names in API scripts until [ZBX
 
 Template hostgroups start with the prefix `Templates`, followed by the template classification (tasks, duties, etc.) and a template category. The category can have multiple levels, for example: `Template:Tasks::Apps::Mon`.
 
-## Usermacros
+# Usermacros
 By Zabbix specifications, user macros are always written in upper case and cannot contain spaces (see [documentation](https://www.zabbix.com/documentation/3.0/manual/config/macros/usermacros)).
 Therefor, we will use the underscore as a word separator within the macro name.
 
