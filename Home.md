@@ -13,4 +13,8 @@ For instance, a typical webserver would have the following underlying duties to 
 - A functioning OS (Linux)
 - A working webserver application (Apache)
 
-To understand how the different layers of templates are organised, see the [[Template Hierarchy|Template Hierarchy]] page.
+Each of these duties will consist of a number of tasks. For instance, the Apache daemon needs to be running (some `httpd` processes running) and it needs to respond to network requests (TCP/IP port 80 listening).
+
+Both can be defined separately as sub templates (called 'task' templates) of the Apache webserver duty template. This way, we'll be able to swap out the monitoring of the Apache processes for NGINX while retaining all the other task templates. 
+
+To further understand how the different layers of templates are organised, see the [[Template Hierarchy|Template Hierarchy]] page.
