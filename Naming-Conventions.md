@@ -3,10 +3,10 @@
 ## Visible name
 Templates have 2 name fields in Zabbix, the 'Template name' and the 'Visible name'.
 We use the 'Visible name' to represent the template in human readable form as it is the name a Zabbix operator will normally see when using the GUI.
-The name always starts with the string 'Template' followed by the template type (Task, Duty, Role or Profile) and a description of the template.
-A double colon is uses as a field seperator. Use underscores instead of spaces.
+The name always starts with the string 'Template' followed by the template type (Task, Duty, Role or Profile), the template category and the template name.
+A double colon is uses as a field seperator. Use underscores instead of spaces in the template name.
 
-e.g.: `Template::Task::ICMP_Ping`
+e.g.: `Template::Duty::OS::Windows`
 
 ## Template name
 The more technical 'Template name' is the name that we will mostly use in scripts and within Zabbix configuration.
