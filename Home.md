@@ -1,3 +1,7 @@
-Welcome to the zabbix-templates-30 wiki!
+**Zabbix-templates-30** uses the `tasks and duties` design pattern for the [Zabbix](http://www.zabbix.com) template design.
+This wiki is used to document the underlying ideas and conventions used in the design pattern.
 
-[[Template Hierarchy|Template Hierarchy]]
+The idea for the pattern is loosely based on the 'Roles and Profiles' pattern used in the Puppet community.
+See [this presentation](https://puppet.com/presentations/designing-puppet-rolesprofiles-pattern) on the concept by [Craig Dunn](https://github.com/crayfishx) or his [blogpost](http://www.craigdunn.org/2012/05/239/) about it.
+
+To understand how the different layers of templates are organised, see the [[Template Hierarchy|Template Hierarchy]] page.
