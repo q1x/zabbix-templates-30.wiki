@@ -23,7 +23,7 @@ Triggers on this level in the template hierarchy will represent the state of a c
 Graphs can combine items from multiple module level templates if so desired.
 Also, it makes sense to create host screens on this level to give a broader overview of a hosts functioning although the Role templates might be better suited for this.
 
-## Roles
+# Role Templates
 
 Role templates merge the various services into a hosts role, for instance `LAMP server` or `Brand-X Access Switch`.
 
@@ -31,7 +31,7 @@ If needed, [calculated items](https://www.zabbix.com/documentation/3.0/manual/co
 
 The role level templates are perfect to configure a host level dashboard in the form of a host screen.
 
-# Profiles
+# Profile Templates
 
 The sole purpose of the profile template is to add a layer in the hierarchy where we can override lower level usermacros to set default macros for a host role within a certain environment.
 Profile templates *don't* contain any graphs, screens, items or triggers, all of those are inherited from lower level templates.
