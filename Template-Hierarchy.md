@@ -25,7 +25,7 @@ Also, it makes sense to create host screens on this level to give a broader over
 
 # Role Templates
 
-Role templates merge the various services into a hosts role, for instance `LAMP server` or `Brand-X Access Switch`.
+Role templates merge the various duties into a hosts role, for instance `LAMP server` or `Brand-X Access Switch`.
 
 If needed, [calculated items](https://www.zabbix.com/documentation/3.0/manual/config/items/itemtypes/calculated) and triggers can be used to provide host level information. Triggers can go up to the disaster severity level.
 
@@ -33,7 +33,9 @@ The role level templates are perfect to configure a host level dashboard in the 
 
 # Profile Templates
 
-The sole purpose of the profile template is to add a layer in the hierarchy where we can override lower level usermacros to set default macros for a host role within a certain environment.
+The **sole** purpose of the profile template is to add a layer in the hierarchy where we can override lower level usermacros to set macros for a host role within a certain environment.
 Profile templates *don't* contain any graphs, screens, items or triggers, all of those are inherited from lower level templates.
 
-A profile template should be the only (exclusive) template that is linked to an actual host.
+A profile template should be the only (exclusive) template that is linked to an actual host in Zabbix.
+In some cases this can mean that the profile template is just an empty shell, containing no customisations.
+We still do this as we want to be able to tweak the used template to our environment even if the underlying templates are updated with other defaults for the used usermacros. This way we can retain our current behaviour.
