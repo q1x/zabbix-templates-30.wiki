@@ -1,4 +1,4 @@
-**Zabbix-templates-30** uses the `tasks and duties` design pattern for the [Zabbix](http://www.zabbix.com) template design.
+**Zabbix-templates-30** uses the 'Tasks and Duties' design pattern for the [Zabbix](http://www.zabbix.com) template design.
 This wiki is used to document the underlying ideas and conventions used in the design pattern.
 
 The idea for the pattern is loosely based on the 'Roles and Profiles' pattern used in the Puppet community.
