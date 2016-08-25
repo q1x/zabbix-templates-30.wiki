@@ -1,9 +1,7 @@
-# Template Hierarchy
-
 The template hierarchy uses inherentence via template linking to model a monitoring profile which can be linked to a host.
 The advantage of using template linking in multiple layers is that you can override usermacros on any of the levels to achieve a different behaviour for items or triggers that reside on a lower level in the chain.
 
-## Task Templates
+# Task Templates
 
 Task templates are the lowest layer of templates used in the template hierarchy. They contain items, triggers and graphs to only monitor a specific function of a host. For instance, the template `t_task_icmp_ping` only monitors host reachability via ICMP.
 
@@ -15,7 +13,7 @@ Graphs can be created that use the items from the template. Host screens are gen
 
 Preferably, [LLD](https://www.zabbix.com/documentation/3.0/manual/discovery/low_level_discovery) should be used to populate items, graphs and triggers.
 
-## Duty Templates
+# Duty Templates
 
 Duty templates are used to combine data from lower task templates into a view of a particular service or duty of a host.
 The duty level templates should not contain any items, except for [calculated items](https://www.zabbix.com/documentation/3.0/manual/config/items/itemtypes/calculated) that calculate a service state or item averages based on item values from task level items.
@@ -33,7 +31,7 @@ If needed, [calculated items](https://www.zabbix.com/documentation/3.0/manual/co
 
 The role level templates are perfect to configure a host level dashboard in the form of a host screen.
 
-## Profiles
+# Profiles
 
 The sole purpose of the profile template is to add a layer in the hierarchy where we can override lower level usermacros to set default macros for a host role within a certain environment.
 Profile templates *don't* contain any graphs, screens, items or triggers, all of those are inherited from lower level templates.
