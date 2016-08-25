@@ -24,7 +24,7 @@ The second field contains a denominator for the template type (see [[Hierarchy|T
 
 
 # Hostgroups
-Hostgroups are used to group templates per template type (see [Hierarchy](#template-hierarchy)) and per category.
+Hostgroups are used to group templates per template type (see [[Hierarchy|Template Hierarchy]]) and per category.
 
 As hostgroups lack hierarchy in Zabbix 3.0.x (see [ZBXNEXT-1262](https://support.zabbix.com/browse/ZBXNEXT-1262)), we need to define another way to organise the templates in a hierarchical way.
 We will define hierarchy via fields in the hostgroup name.
