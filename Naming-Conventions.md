@@ -31,7 +31,7 @@ We will define hierarchy via fields in the hostgroup name.
 To allow easier navigation, a double colon (::) is used to separate the various fields within the group name.
 This will also make it easier to parse the group names in API scripts until [ZBXNEXT-2934](https://support.zabbix.com/browse/ZBXNEXT-2934) is implemented.
 
-Template hostgroups start with the prefix `Templates`, followed by the template classification (tasks, duties, etc.) and a template category. The category can have multiple levels, for example: `Template:Tasks::Apps::Mon`.
+Template hostgroups start with the prefix `Templates`, followed by the template classification (tasks, duties, etc.) and a template category. The category can have multiple levels, for example: `Templates:Tasks::Apps::Mon`.
 
 # Usermacros
 By Zabbix specifications, user macros are always written in upper case and cannot contain spaces (see [documentation](https://www.zabbix.com/documentation/3.0/manual/config/macros/usermacros)).
