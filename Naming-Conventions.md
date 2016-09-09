@@ -41,4 +41,5 @@ The macro name consists of several fields. The first field specifies the primary
 
 - `I_`:	Items (parameters)
 - `T_`:	Triggers (function parameters and expressions)
+- `L_`: LLD filter macro (regex)
 
